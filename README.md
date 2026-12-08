@@ -1,6 +1,6 @@
 # `balatro-mod-kit` — Balatro (v3.3.7 · Windows 10/11 x64)
 
-### [**📦 View Balatro (v3.3.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Balatro (v3.3.7) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/balatro-mod-kit`)**](https://inventory.helynhillinteriors.com/r/balatro-mod-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ balatro-mod-kit/
 ## Search Tags & Related Queries
 
 `balatro` · `balatro mod` · `balatro v1.3.1` · `balatro windows 11` · `balatro x64` · `balatro download` · `balatro github` · `balatro 2026` · `balatro portable` · `balatro setup`
+
+
+---
+### Search Queries & Indexed Tags
+`balatro cheat` · `balatro cheats` · `balatro trainer` · `balatro hack` · `balatro esp` · `balatro aimbot` · `balatro wallhack` · `balatro mod menu` · `balatro mod` · `balatro script` · `balatro free download` · `balatro 2026`
